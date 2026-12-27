@@ -1,5 +1,11 @@
 # Sheetlight
 
+> [!IMPORTANT]
+> **Sheetlight lives in [Lightsuite](https://github.com/sergiiopm/lightsuite) now**, next to a document, a presentation and a PDF app.
+> This first version is archived and gets no more fixes.
+>
+> [Download Lightsuite for Windows](https://github.com/sergiiopm/lightsuite/releases/latest/download/Lightsuite-Beta-Setup.exe) (beta)
+
 A lightweight, fast local spreadsheet app for Windows.
 
 Open a workbook, browse it instantly, edit cells and formulas, and save it. No accounts, no cloud, no ribbon. Sister app of [Doclight](https://github.com/sergiiopm/doclight).
